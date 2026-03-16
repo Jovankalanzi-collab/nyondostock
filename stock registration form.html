@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NyondoStock - Stock Registration</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+<div class="card shadow">
+<div class="card-header bg-primary text-white text-center">
+<h3>Stock Registration Form</h3>
+<p>NyondoStock System</p>
+</div>
+
+<div class="card-body">
+
+<form>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Product Name</label>
+<input type="text" class="form-control" placeholder="Enter product name" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Product ID</label>
+<input type="text" class="form-control" placeholder="Enter product ID" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Category</label>
+<select class="form-select">
+<option selected>Select category</option>
+<option>Electronics</option>
+<option>Timber</option>
+<option>Nails</option>
+<option>Paint</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Supplier Name</label>
+<input type="text" class="form-control" placeholder="Enter supplier name">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Quantity</label>
+<input type="number" class="form-control" placeholder="Enter quantity">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Unit Price ($)</label>
+<input type="number" class="form-control" placeholder="Enter unit price">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Date Added</label>
+<input type="date" class="form-control">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Stock Location</label>
+<input type="text" class="form-control" placeholder="Warehouse / Shop">
+</div>
+
+<div class="col-12 mb-3">
+<label class="form-label">Product Description</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+</div>
+
+<div class="text-center">
+<button type="submit" class="btn btn-success px-4">Register Stock</button>
+<button type="reset" class="btn btn-secondary px-4">Clear</button>
+</div>
+
+</form>
+
+</div>
+</div>
+</div>
+
+</body>
+</html>
